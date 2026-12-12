@@ -172,19 +172,44 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 可以设置自定义 DNS 吗？</h5></div>
+    <div class="panel-body">
+        支持自定义 DNS，可配置本地或远程 DNS 服务器，包括 DoH/DoT。正确配置可提升解析速度、防止 DNS 污染，提高访问稳定性和安全性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>WinXray 支持测速功能吗？</h5></div>
+    <div class="panel-body">
+        支持。WinXray 提供节点延迟测速功能，可检测每个节点的响应时间与可用性。测速结果能帮助用户选择最快线路，也能排除无效或不稳定的节点，提高整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan 服务器如何防止被扫描到真实 IP？</h5></div>
     <div class="panel-body">
         可以把 Trojan 部署在反向代理或 CDN 后端，使用 CDN 的中转与域名伪装；同时避免在服务器上暴露其他与域名不匹配的服务，关闭 FTP/SSH 直连并设置防火墙白名单。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 与 Nekobox 有什么不同？</h5></div>
+    <div class="panel-heading"><h5>QuantumultX 如何实现按端口和协议分流？</h5></div>
     <div class="panel-body">
-        Nekoray 是一款基于 Qt 的跨平台代理前端，而 Nekobox 更偏向移动端简化使用。两者均支持 V2Ray/VLESS/Trojan 协议，但 Nekobox 提供了更轻量的界面和更快的连接启动速度。<hr />    </div>
+        QuantumultX 支持按 TCP、UDP、端口及应用协议分流流量，结合策略组选择最优节点。可为游戏、视频和广告屏蔽提供最佳网络体验，提高访问速度和稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 的多策略组能带来什么优势？</h5></div>
+    <div class="panel-body">
+        多策略组可将节点按用途或地域分类，结合路由规则实现精准分流。用户无需频繁切换节点即可自动使用最佳线路，提高网络访问效率和稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 能否同时管理多个客户端节点？</h5></div>
     <div class="panel-body">
         支持。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。用户可通过策略组灵活管理节点，实现多客户端分流和网络优化，提高使用便利性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 协议和混淆选择如何影响稳定性？</h5></div>
+    <div class="panel-body">
+        根据网络封锁情况选择合适协议和混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量。合理组合可提升抗封锁能力和连接稳定性，确保节点长期可用，优化网络访问。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 与 Nekobox 有什么不同？</h5></div>
+    <div class="panel-body">
+        Nekoray 是一款基于 Qt 的跨平台代理前端，而 Nekobox 更偏向移动端简化使用。两者均支持 V2Ray/VLESS/Trojan 协议，但 Nekobox 提供了更轻量的界面和更快的连接启动速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS + XTLS 模式适合高并发环境吗？</h5></div>
@@ -194,32 +219,7 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
 <div class="panel panel-default">
     <div class="panel-heading"><h5>如何在 Clash for Android 中导入订阅链接？</h5></div>
     <div class="panel-body">
-        Clash for Android 支持通过订阅链接快速导入节点。用户只需在配置界面中点击“新建配置”，选择“URL 导入”并粘贴订阅地址即可，程序会自动下载并解析所有节点配置。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>QuantumultX 如何实现按端口和协议分流？</h5></div>
-    <div class="panel-body">
-        QuantumultX 支持按 TCP、UDP、端口及应用协议分流流量，结合策略组选择最优节点。可为游戏、视频和广告屏蔽提供最佳网络体验，提高访问速度和稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 支持测速功能吗？</h5></div>
-    <div class="panel-body">
-        支持。WinXray 提供节点延迟测速功能，可检测每个节点的响应时间与可用性。测速结果能帮助用户选择最快线路，也能排除无效或不稳定的节点，提高整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 的多策略组能带来什么优势？</h5></div>
-    <div class="panel-body">
-        多策略组可将节点按用途或地域分类，结合路由规则实现精准分流。用户无需频繁切换节点即可自动使用最佳线路，提高网络访问效率和稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 协议和混淆选择如何影响稳定性？</h5></div>
-    <div class="panel-body">
-        根据网络封锁情况选择合适协议和混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量。合理组合可提升抗封锁能力和连接稳定性，确保节点长期可用，优化网络访问。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 可以设置自定义 DNS 吗？</h5></div>
-    <div class="panel-body">
-        支持自定义 DNS，可配置本地或远程 DNS 服务器，包括 DoH/DoT。正确配置可提升解析速度、防止 DNS 污染，提高访问稳定性和安全性。    </div>
+        Clash for Android 支持通过订阅链接快速导入节点。用户只需在配置界面中点击“新建配置”，选择“URL 导入”并粘贴订阅地址即可，程序会自动下载并解析所有节点配置。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -267,16 +267,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2"><a href="/free-nodes/2026-12-4-node-share.htm" title="「12月4日」最高速度20.6M/S，Singbox节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Surfboard免费节点订阅链接">「12月4日」最高速度20.6M/S，Singbox节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Shadowrocket节点/Surfboard免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-12-2-node-share.htm" title="「12月2日」最高速度22.1M/S，Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接">「12月2日」最高速度22.1M/S，Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-share-surfboard-node.htm" title="「11月22日」最高速度19M/S，Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接">「11月22日」最高速度19M/S，Trojan节点/SSR节点/Singbox节点/Shadowrocket节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-5.htm" title="「11月5日」最高速度22.4M/S，V2ray节点/Shadowrocket节点/Clash节点/Singbox节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接">「11月5日」最高速度22.4M/S，V2ray节点/Shadowrocket节点/Clash节点/Singbox节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-node-share.htm" title="「11月28日」最高速度18.1M/S，Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接">「11月28日」最高速度18.1M/S，Singbox节点/SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-21.htm" title="「11月21日」最高速度22M/S，Trojan节点/SSR节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/Surfboard免费节点订阅链接">「11月21日」最高速度22M/S，Trojan节点/SSR节点/Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-share-surfboard-node.htm" title="「11月18日」最高速度19.3M/S，V2ray节点/Clash节点/Shadowrocket节点/Singbox节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接">「11月18日」最高速度19.3M/S，V2ray节点/Clash节点/Shadowrocket节点/Singbox节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-node-subscribe.htm" title="「11月26日」最高速度19.8M/S，Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Surfboard免费节点订阅链接">「11月26日」最高速度19.8M/S，Singbox节点/Trojan节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Surfboard免费节点订阅链接</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/linux-surfboard-node-2026-12-1.htm" title="「12月1日」最高速度19.9M/S，Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接">「12月1日」最高速度19.9M/S，Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点/Trojan节点/Surfboard免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-16-free-node-subscribe.htm" title="「11月16日」最高速度21.7M/S，Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Trojan节点/Singbox节点/Surfboard免费节点订阅链接">「11月16日」最高速度21.7M/S，Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Trojan节点/Singbox节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-clash-node-daily-updates.htm" title="「11月6日」最高速度18.1M/S，Clash节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接">「11月6日」最高速度18.1M/S，Clash节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-11-9.htm" title="「11月9日」最高速度22M/S，SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接">「11月9日」最高速度22M/S，SSR节点/Shadowrocket节点/Trojan节点/Clash节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-surfboard-node.htm" title="「11月10日」最高速度20.3M/S，Shadowrocket节点/Trojan节点/SSR节点/Clash节点/Singbox节点/V2ray节点/Surfboard免费节点订阅链接">「11月10日」最高速度20.3M/S，Shadowrocket节点/Trojan节点/SSR节点/Clash节点/Singbox节点/V2ray节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-surfboard-2026-11-11.htm" title="「11月11日」最高速度18.1M/S，Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点/Surfboard免费节点订阅链接">「11月11日」最高速度18.1M/S，Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Clash节点/Surfboard免费节点订阅链接</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/linux-surfboard-node-2026-12-3.htm" title="「12月3日」最高速度21.8M/S，Singbox节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点/Trojan节点/Surfboard免费节点订阅链接">「12月3日」最高速度21.8M/S，Singbox节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点/Trojan节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/linux-surfboard-node-2026-11-15.htm" title="「11月15日」最高速度22.6M/S，Singbox节点/SSR节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点/Surfboard免费节点订阅链接">「11月15日」最高速度22.6M/S，Singbox节点/SSR节点/Clash节点/Trojan节点/Shadowrocket节点/V2ray节点/Surfboard免费节点订阅链接</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-subscribe-node-2026-11-13.htm" title="「11月13日」最高速度22.1M/S，Clash节点/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接">「11月13日」最高速度22.1M/S，Clash节点/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Surfboard免费节点订阅链接</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -288,7 +288,7 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">5</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">12</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
